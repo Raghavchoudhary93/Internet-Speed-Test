@@ -1,4 +1,4 @@
-# NetPulse CLI
+# Internet Speed Test By Naru Choudhary
 
 A lightweight, dependency-free Python internet speed test designed for Android (Termux) and other platforms with Python 3.8+.
 
